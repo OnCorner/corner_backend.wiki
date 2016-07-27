@@ -1,6 +1,6 @@
 # Config
 
-## connections.js
+## config/connections.js
 ```
 someMongodbServer: {
     adapter: 'sails-mongo',
@@ -12,7 +12,7 @@ someMongodbServer: {
   },
 ```
 
-## models.js
+## config/models.js
 ```
 connection: 'someMongodbServer',
 ```
